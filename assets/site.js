@@ -116,7 +116,7 @@ const MAIL=["brdw649","gmail.com"];
   });
   buildRail();buildIndex();placeIdx();
   matchMedia("(min-width:1000px)").addEventListener("change",placeIdx);
-  const sc=document.createElement("script");sc.src="assets/search.js?v=1795934599";document.body.appendChild(sc);
+  const sc=document.createElement("script");sc.src="assets/search.js?v=1795934683";document.body.appendChild(sc);
 })();
 
 /* Side outline: one dash per heading on the page; hover lists them, click jumps. */
