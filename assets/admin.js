@@ -49,12 +49,14 @@ function saveDraft(p,html,sha){const d=drafts();if(html===null)delete d[p];else 
 /* 真的測一次寫入權限：建立一個沒有被引用的小 blob（不會改到網站，GitHub 之後會自動清掉） */
 async function login(){
   const r=await gh("https://api.github.com/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:"ok",encoding:"utf-8"})});
-  return r.status===201;
+  return r.status;
 }
 $("#login-form").onsubmit=async e=>{
   e.preventDefault();token=$("#token").value.trim();$("#login-msg").textContent="檢查中…";
-  if(await login()){try{localStorage.setItem("adm-token",token)}catch(e){}start()}
-  else $("#login-msg").textContent="這組 token 不能寫入 "+REPO+"。請在 GitHub 勾選這個 repo，並把 Contents 設成 Read and write。";
+  const st=await login();
+  if(st===201){try{localStorage.setItem("adm-token",token)}catch(e){}start()}
+  else if(st===401)$("#login-msg").textContent="這組 token 無效：可能已被刪除、已過期，或沒有完整複製。請到 GitHub 複製最新的 token 再貼一次。";
+  else $("#login-msg").textContent="這組 token 不能寫入 "+REPO+"（錯誤 "+st+"）。請在 GitHub 勾選這個 repo，並把 Contents 設成 Read and write。";
 };
 $("#logout").onclick=()=>{if(!confirm("登出後要重新貼 token，確定？"))return;try{localStorage.removeItem("adm-token")}catch(e){}location.reload()};
 
@@ -618,7 +620,7 @@ function start(){
   openPage([...SITE.pages,...(SITE.lists||[])].some(([p])=>p===want)?want:SITE.pages[0][0]);
 }
 (async()=>{
-  if(token&&await login().catch(()=>false))start();
+  if(token&&await login().catch(()=>0)===201)start();
   else{$("#login").hidden=false;if(token)$("#login-msg").textContent="這組 token 失效或沒有寫入權限（Contents 要 Read and write），請修正後重新貼上。"}
 })();
 })();
