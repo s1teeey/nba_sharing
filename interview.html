@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>口試｜推甄分享｜台大商研、台大國企</title>
+<meta content="台大商研所、國企所推甄口試：面試題型、準備方式，以及 106–116 學年度心得文。" name="description"/>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link href="assets/site.css?v=1795925976" rel="stylesheet"/>
+<style>
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px 48px}
+.fmt h3{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;border-bottom:2px solid var(--rule)}
+.stages{list-style:none;margin:0;padding:0;counter-reset:st}
+.stages li{display:grid;grid-template-columns:34px 1fr;padding:12px 0;border-bottom:1px solid var(--line)}
+.stages li::before{counter-increment:st;content:counter(st);font-weight:900;font-size:20px;color:var(--accent-ink);line-height:1.4}
+.stages b{display:block}
+.stages span{color:var(--muted);font-size:14.5px}
+.fmt .links-inline{margin-top:12px;font-size:14.5px}
+.fmt h3 .mins{color:var(--muted);font-size:13.5px;font-weight:700}
+.fmt [data-d="ba"] .stages li::before{color:var(--ba)}
+.fmt [data-d="ib"] .stages li::before{color:var(--ib)}
+.stages li>details{min-width:0}
+.stg summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto 18px;gap:12px;align-items:start}
+.stg summary::-webkit-details-marker{display:none}
+.stg summary::after{content:"+";font-size:20px;font-weight:400;line-height:1.2;color:var(--muted);text-align:right}
+.stg[open] summary::after{content:"−"}
+.fmt [data-d="ba"] .stg summary::after{color:var(--ba)}
+.fmt [data-d="ib"] .stg summary::after{color:var(--ib)}
+.stg .who{font-size:13.5px;font-weight:700;white-space:nowrap;padding-top:2px}
+.stg .who small{font-weight:400;color:var(--muted);margin-left:2px}
+.stg .body{margin-top:10px;padding:2px 0 2px 18px;border-left:3px solid var(--accent,#7c5cff);font-size:14.5px;display:grid;gap:6px}
+.stg .body:empty{display:none}
+.stg .body .how{color:var(--muted);font-size:13.5px}
+.stg .body ol{margin:0;padding-left:20px;display:grid;gap:4px}
+.stg .body ol li{display:list-item;padding:0;border:0}
+.stg .body ol li::before{content:none}
+.stg:not(.has) summary{cursor:default}
+.stg:not(.has) summary::after{content:""}
+.more{border-bottom:1px solid var(--line)}
+.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:12px 0;font-weight:800}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";font-size:20px;font-weight:400;line-height:1}
+.more[open] summary::after{content:"−"}
+.fmt [data-d="ba"] .more summary::after{color:var(--ba)}
+.fmt [data-d="ib"] .more summary::after{color:var(--ib)}
+.more .body{padding:0 0 16px;font-size:14.5px;display:grid;gap:12px}
+.more .st b{display:block}
+.more .st small{color:var(--muted);font-size:13px}
+.more ol{margin:4px 0 0;padding-left:20px;display:grid;gap:2px}
+.more table{border-collapse:collapse;width:100%;font-size:13.5px}
+.more th,.more td{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.more th{color:var(--faint);font-weight:800;font-size:12.5px}
+.more td.y{font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.more td small{display:block;color:var(--faint);font-size:12px}
+.more .unk{color:var(--faint)}
+.more th small.kc{font-weight:400;color:var(--faint);margin-left:4px}
+.more small.prof,.more td small.prof{display:inline;font-size:.8em;font-weight:400;color:var(--muted);margin-left:2px}
+.tips{list-style:none;margin:0;padding:0}
+.tips li{padding:18px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.tips li:last-child{border-bottom:1px solid var(--line)}
+.tips p{color:var(--muted)}
+.tips .from{font-size:13.5px;font-weight:700}
+</style>
+<link rel="icon" href="favicon-32.png?v=3" type="image/png" sizes="32x32" />
+<link rel="icon" href="icon-512.png?v=3" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
+</head>
+<body>
+<main class="wrap">
+<header class="page-head">
+<p class="crumb"><a data-k="interview.001" href="./">首頁</a><span data-k="interview.002"> / 口試</span></p>
+<h1 data-k="interview.003">口試準備</h1>
+<p class="lede"><span data-k="interview.004">兩所的口試均分為三關：個人、英文、邏輯。可以在</span><a data-k="interview.005" href="ba.html#tl">商研</a><span data-k="interview.006">、</span><a data-k="interview.007" href="ib.html#tl">國企</a><span data-k="interview.008">教授分頁查看近年各關的面試委員。</span></p>
+</header>
+<div class="stack">
+<section>
+<div class="sec-head"><h2><span class="no">01</span>題型<small>以 116 為例</small></h2></div>
+<div class="fmt">
+<div data-d="ba">
+<h3><span class="hl-ba" data-k="interview.010">商研</span> <span class="mins" data-k="interview.011">三關・每關 4 分鐘</span></h3>
+<ol class="stages">
+<li><details class="stg has"><summary><div><b data-k="interview.012">個人關</b><span data-k="interview.013">一分鐘自介，針對個人資料表提問</span></div><span class="who">許鉅秉<small>教授</small></span></summary><div class="body"><ol><li>一分鐘自我介紹。</li><li>今年和去年申請有什麼不一樣？（申請動機）</li><li>你想走供應鏈，系上有哪些教授能幫助你？</li></ol></div></details></li>
+<li><details class="stg has"><summary><div><b data-k="interview.014">英文關</b><span data-k="interview.015">閱讀約一分鐘後摘要、回答討論</span></div><span class="who">劉怡靖<small>教授</small></span></summary><div class="body"><p class="how">文章：<a href="https://www.businessinsider.com/target-revamped-soho-store-in-new-york-photos-2026-10" target="_blank" rel="noopener">Target 改裝紐約 SoHo 門市（Business Insider，2026 年 10 月）</a></p><ol><li>摘要。</li><li>你認為他們為什麼做出這樣的調整？會帶來什麼影響？</li><li>這樣做會碰到什麼挑戰？</li></ol></div></details></li>
+<li><details class="stg has"><summary><div><b data-k="interview.016">邏輯關</b><span data-k="interview.017">看完題目有思考時間，選擇立場說明，回答追問</span></div><span class="who">柯冠州<small>教授</small></span></summary><div class="body"><ol><li>有人認為 AI 能降低創作者成本、有助影視產業發展，也有人認為 AI 會摧毀影視創作。選一個立場並說明。</li><li>追問：AI 要怎麼幫助傳統電視、電影產業？</li><li>追問：除此之外還有其他方法嗎？</li></ol></div></details></li>
+</ol>
+<details class="more" data-src="ba" data-what="tl"><summary data-k="interview.019">近五年面試官</summary><div class="body" data-nokey="">載入中…</div></details>
+</div>
+<div data-d="ib">
+<h3><span class="hl-ib" data-k="interview.020">國企</span> <span class="mins" data-k="interview.021">三關・每關 5 分鐘</span></h3>
+<ol class="stages">
+<li><details class="stg has"><summary><div><b data-k="interview.022">英文關</b><span data-k="interview.023">閱讀 A4 單面文章 2.5 分鐘後摘要、問題討論</span></div><span class="who">林宏璋<small>教授</small></span></summary><div class="body"><p class="how">我拿到的文章（每個人的文章不一定一樣）：<a href="https://www.bloomberg.com/news/articles/2025-12-04/trump-s-ai-dominance-plans-threatened-by-his-own-attacks-on-solar-wind" target="_blank" rel="noopener">川普打壓太陽能、風電，衝擊美國 AI 發展（Bloomberg，2025 年 12 月）</a></p><ol><li>How's your day going?</li><li>摘要。</li><li>追問：川普的政策會造成什麼影響？為什麼？</li><li>追問：你認為川普的政策正確 / 合理嗎？</li></ol></div></details></li>
+<li><details class="stg has"><summary><div><b data-k="interview.024">邏輯關</b><span data-k="interview.025">陌生問題分析，我被問到的是路易莎財報</span></div><span class="who">陳聿宏<small>教授</small></span></summary><div class="body"><ol><li>平常喝咖啡嗎？喝哪一家？為什麼？喝過路易莎嗎？</li><li>路易莎上半年財報：賣 100 元的咖啡只有 0.5 元進到股東口袋。路易莎遇到了什麼問題？</li><li>為什麼同價位的 Cama Café 沒有遇到這個問題？</li></ol></div></details></li>
+<li><details class="stg has"><summary><div><b data-k="interview.026">個人關</b><span data-k="interview.027">沒有自介，針對個人資料表、成績單提問</span></div><span class="who">洪茂蔚<small>教授</small></span></summary><div class="body"><ol><li>個人資料表上的社團經驗，哪些能展現你的領導力？</li><li>最喜歡、收穫最多、或讓你選擇國企所的課程是哪一門？</li><li>有沒有修過國際或全球經濟相關的課？</li><li>某一門通識課學到了什麼？</li><li>英文檢定成績有沒有要重考？有沒有出國交換？</li></ol></div></details></li>
+</ol>
+<details class="more" data-src="ib" data-what="tl"><summary data-k="interview.029">近五年面試官</summary><div class="body" data-nokey="">載入中…</div></details>
+</div>
+</div>
+</section>
+<section style="--pw:none">
+<div class="sec-head"><h2><span class="no">02</span>個人關</h2></div>
+<div class="prose">
+<p>國企、商研兩所的口試相對好準備，申請者的專業背景都不同，因此也不會有專業關。我認為教授會想在這關知道以下三件事：</p>
+<ol class="keys row">
+<li>申請者<mark>過去的</mark>經歷是否展現不錯的能力<small>By 學業、實習、競賽、獲獎等經歷</small></li>
+<li>申請者<mark>未來的</mark>發展方向是否與系所專業相吻合<small>By 動機、對系所的了解</small></li>
+<li>除此之外，<mark>眼前的</mark>申請者是一個什麼樣的人<br><small>By 個人特質、當天的儀態</small></li>
+</ol>
+<p>因此，我將個人關分為以下<mark>七個面向</mark>準備。</p>
+
+<h3>1. 個人資料表</h3>
+<p><mark>精心設計＋熟讀</mark>（詳見書審分頁）&nbsp;<small>口試時教授手上會有個人資料表，國企所教授則還會翻看成績單</small></p>
+
+<h3>2. 自我介紹</h3><p>建議多參考網路上不同的範例，了解各種自我介紹的呈現方式，再依照自己的經歷、習慣與表達風格，找到最適合自己的故事線。我的自我介紹圍繞著上文提到的三點，既然教授早晚都會想知道，我會直接在面試一開始就全盤托出。</p><p>我主要準備 90 秒版本，進可攻退可守。我認為自我介紹不會超過 2 分鐘（畢竟一關也就 5 分鐘），遇到 1 分鐘的，我會壓縮其中的 2 段經歷（eg, 教授有興趣的話可以再跟教授分享⋯⋯）；遇到 2 分鐘的，我會放慢語速，並將動機展開，退一萬步來說，講不到兩分鐘也無妨。</p><p>開場與收尾值得特別琢磨，避免開頭過於制式，結尾則要盡可能留下個人的記憶點。此外，儀態同樣重要。我甚至會特別留意西裝外套的鈕扣（觀察下來其他人似乎不太會在意），但我想任何細節都要影響辦法做到的最好，畢竟是第一印象。</p><p><small>參考連結：<a href="https://youtu.be/Ks-_Mh1QhMc" target="_blank" rel="noopener">TED Talk｜Your Body Language May Shape Who You Are</a>、<a href="https://youtu.be/JqfpOX76a-k" target="_blank" rel="noopener">怎麼準備自我介紹？破解面試難題：自我介紹的三大黃金法則｜Dr. Harvey不廢話</a></small></p>
+<div class="cols"><div class="col"><h3>3. 動機</h3><ul>
+<li><b>現在：</b>就讀研究所的動機；機會成本（為什麼不讀ＯＯ？）<br><small>就業、OO 所、OO 學校、出國等，同時錄取會選哪個？</small></li><li><b>未來：</b>想往特定領域、特定產業發展的動機<br><small>該產業、該領域各準備一個相關問題</small></li>
+</ul></div><div class="col"><h3 style="max-width: none;">4. 修課</h3><ul>
+<li><b>大學</b>：最⋯⋯的課、修課領域與ＯＯ所及未來發展方向的關係</li>
+<li><b>研究所</b>：想修的課、系所的哪些教授可以提供什麼樣的幫助<br><small>教授：主力 1 位（詳述）＋其他 2–3 位（略述）</small></li>
+</ul></div></div>
+
+
+<div class="cols"><div class="col"><h3 style="max-width: 470px;">5. 經歷<small style="font-weight: normal;">特別是個人資料表上有提到的經歷</small></h3><ul>
+<li>展現ＯＯ特質的例子&nbsp;<small>如：解決問題、領導力、團隊合作等</small></li>
+<li>社團、實習、專案、競賽分別做了什麼 <small>各準備一個例子</small></li></ul></div><div class="col"><h3>6. 時事<small style="font-weight: normal;">如 AI、政策、科技發展</small></h3><ul>
+<li>對ＯＯ領域、產業、系所的衝擊、互補或增益。<br><small>我是上網去看教授及企業家對這些議題的看法</small></li>
+</ul></div></div>
+
+
+
+
+
+<h3>7. 其他</h3>
+<ul class="row">
+<li>想跟教授分享的事，留下個人記憶點（10–30 秒）<br><small>eg. 特別的經歷、進步的展現、未來的目標等</small></li><li><a href="reviews.html">考古題</a><br><small>eg. 優缺點、興趣、像什麼動物 / 顏色等、錄取你的理由</small></li></ul></div>
+</section>
+<section>
+<div class="sec-head"><h2><span class="no">03</span>英文關</h2></div>
+<div class="prose">
+<div class="cols fig" style="max-width: none; --fw: 440px;">
+<div class="col">
+<h3>進行方式<small style="font-weight: normal;">依考古題整理</small></h3><ul><li>自行閱讀 or 朗讀 <small>開始時教授會說是哪一種</small></li><li>摘要 / 翻譯 / 教授追問&nbsp;<small>少數還會遇到文章以外的問題</small></li><li>篇幅約 3/4 面 A4（250-280 字）<small>115 商研雖是 A5 但版面更擠</small></li></ul><h3>練習方法</h3><ol style="max-width: 390px;">
+<li>每天閱讀 1–3 篇英文文章＆1–2 篇中文文章</li>
+<li>維持閱讀的速度＆摘要的能力</li><li>講就對了，<mark>用最簡單的詞彙講</mark></li></ol><h3>其他</h3><ul><li>相較於自行閱讀，若是需要「朗讀」，<mark>我對文章的理解程度會下降許多</mark>，可能是一個值得注意的點。</li><li>我是訂閱華爾街日報（一個月 3 美元），排程請 AI 每天晚上將文章截取至我指定長度的篇幅，並匯出成 PDF，隔天通勤的時候看。</li><li>國企通常可以閱讀超過 2分鐘、商研則只有 1分鐘（這兩年商研一關僅 4 分鐘），篇幅卻只差一段（約 50字、甚至更少）。</li></ul>
+</div>
+<div class="col">
+<figure class="shot"><img src="img/english-reading.jpg" alt="WSJ 文章請 AI 截成指定篇幅的練習講義" loading="lazy"></figure>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2><span class="no">04</span>邏輯關</h2></div>
+<div class="prose">
+<div class="cols fig" style="max-width: none; --fw: 440px;">
+<div class="col">
+<h3 style="max-width: 520px;">題型<small style="font-weight: normal;">依考古題整理</small></h3><ol style="max-width: 520px;"><li><b>立場與觀點&nbsp;</b><small>選擇同意 / 不同意，說明原因 → 教授追問</small></li>
+<li><b>圖表判斷&nbsp;</b><small>說明這張圖 / 回答問題 → 教授追問</small></li>
+<li><b>陌生問題分析 </b><small style="">如獲利表現、市場進入等 → 教授追問</small></li>
+</ol><h3 style="max-width: none;">我的方法論</h3><ol style="max-width: 540px;"><li><b>立場與觀點<br></b><mark>明確的選一邊站</mark>→ （視情況 confession）→ 說明原因（why）<br>→ 延伸說明（so what）→ 最好能搭配例子輔助說明（example）</li>
+<li><b>圖表判斷<br></b>釐清數字、圖表的定義 → 挑出 2 個關鍵特徵（key feature）<br>→ 說明第一點（why、so what）→ 說明第二點（why、so what）</li>
+<li><b>陌生問題分析&nbsp;<small>以獲利表現為例</small><br></b>Profit = Revenue − Cost → 判斷是價格（P）、銷量（Q），<br>還是成本（C）出了問題 → 提出相對應的解決方案 / 策略（短期 / 長期）</li>
+</ol>
+</div>
+<div class="col">
+<figure class="shot cap"><img src="img/question-card.jpg" alt="邏輯關練習用的抽題 web app 畫面" loading="lazy"><figcaption>設計了一個隨機出題的 web app，題目多為考古題及 AI 仿寫題。<br>翻開題目後開始倒數 1 分鐘，另外每一題均有 3-5 題可能的「追問」。</figcaption></figure>
+</div>
+</div>
+</div>
+</section><section><div class="sec-head"><h2><span class="no">05</span>心態關</h2></div><div class="prose"><h4 style="max-width: none;">1. <mark>面試本質是「溝通」</mark>，當作是能力的考核大可不必，我們要做的是充分表達、避免停止溝通。<br><small style="font-weight: normal;">緊張難免但不要因此害怕而慌了手腳，能進到二階口試的人一定都不菜，大方且真誠的回答結果應該不會太糟。</small></h4><h4 style="max-width: none;">2. 申請者很多、強者不勝枚舉，<mark>想辦法讓教授記住我們</mark>。看到我的名字能稍微掀起一絲回憶，或許因此在決選時勝出也說不定。<br><small style="font-weight: normal;">By 人格特質、個人的記憶點</small></h4><h4 style="max-width: none;">3. 教授們會控制面試時間：提早結束、超時不結束、自我介紹被打斷都很正常，總不可能每個人都壓秒。<br><small style="font-weight: normal;">我在國企每一關都超時、商研每一關都提早結束，最後兩間都正取。</small></h4><h4 style="max-width: none;">4. 如果對面試、或是英文關沒有信心，<mark>強烈推薦報考 9月中的雅思</mark>。口說可以練習英文關，寫作則對應邏輯關。<br><small style="font-weight: normal;">也可以參考看看其他學長姐的心得文~</small><br></h4></div></section>
+</div>
+</main>
+<script>
+/* 116 題目、歷年面試官：從師資名冊頁讀同一份資料，點開時才載入 */
+(function(){
+  const cache={};
+  const load=d=>cache[d]||(cache[d]=fetch(d+".html").then(r=>r.text()).then(h=>{
+    const doc=new DOMParser().parseFromString(h,"text/html");
+    const code=[...doc.querySelectorAll("script:not([src])")].map(x=>x.textContent).find(t=>t.includes("const PROFS"));
+    return new Function(code.slice(0,code.indexOf("const $="))+"\nreturn {Q116,TL};")();
+  }));
+  const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  document.querySelectorAll("details.more").forEach(det=>det.addEventListener("toggle",async()=>{
+    if(!det.open||det.dataset.done)return;
+    const body=det.querySelector(".body");
+    try{
+      const data=await load(det.dataset.src);body.textContent="";
+      if(det.dataset.what==="q116"){
+        data.Q116.stages.forEach(st=>{
+          const b=mk("div","st");const hd=mk("b",null,"第 "+st.s+" 關 "+st.kind+"｜"+st.who);if(!st.who.includes("未知"))hd.appendChild(mk("small","prof","教授"));b.appendChild(hd);
+          b.appendChild(mk("small",null,st.how+(st.topic?" 文章主題："+st.topic:"")));
+          const ol=mk("ol");st.q.forEach(q=>ol.appendChild(mk("li",null,q)));b.appendChild(ol);body.appendChild(b);
+        });
+      }else{
+        const t=mk("table");const hr=t.createTHead().insertRow();
+        const CAT=k=>/英文/.test(k)?"英文":/個人|基本資料|生涯/.test(k)?"個人":"邏輯";
+        const ORDER=data.TL[0].slice(1).map(([,k])=>CAT(k));
+        const place=cells=>{const out=new Array(ORDER.length).fill(null),rest=[];cells.forEach(c=>{const i=ORDER.indexOf(CAT(c[1]));if(i>=0&&!out[i])out[i]=c;else rest.push(c)});return out.map(c=>c||rest.shift()||["未知",""])};
+        hr.appendChild(mk("th",null,"學年度"));ORDER.forEach((c,i)=>{const th=mk("th",null,"第 "+(i+1)+" 關");th.appendChild(mk("small","kc",c));hr.appendChild(th)});
+        const tb=t.createTBody();
+        data.TL.filter(([y])=>y>=112).forEach(([y,...cells])=>{const r=tb.insertRow();r.appendChild(mk("td","y",String(y)));
+          place(cells).forEach(([who])=>{const c=r.insertCell();const nm=mk("span",who.includes("未知")?"unk":null);who.split("、").forEach((w,i)=>{if(i)nm.appendChild(document.createTextNode("、"));nm.appendChild(document.createTextNode(w));if(!w.includes("未知"))nm.appendChild(mk("small","prof","教授"))});c.appendChild(nm)})});
+        body.appendChild(t);
+      }
+      det.dataset.done="1";
+    }catch(e){body.textContent="載入失敗，請重新整理再試"}
+  }));
+  document.querySelectorAll("details.more[open]").forEach(d=>d.dispatchEvent(new Event("toggle")));
+})();
+</script>
+<script src="assets/site.js?v=1795925976"></script>
+</body>
+</html>
